@@ -1,0 +1,79 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: #202f36;
+  background: #f6f8f7;
+  font: 16px/1.8 system-ui, sans-serif;
+}
+main {
+  max-width: 800px;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: auto;
+  padding: 0 clamp(16px, 5vw, 40px) 18px;
+  display: flex;
+  flex-direction: column;
+}
+header, h2, footer, .composer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+header { padding: 20px 0; border-bottom: 1px solid #dae3df; }
+.logo, .send { color: white; background: #146955; border-radius: 12px; }
+.logo { width: 38px; text-align: center; font-size: 21px; }
+h1 { font-size: 21px; margin: 0; }
+.badge {
+  margin-left: auto;
+  background: #e2eee9;
+  color: #285e50;
+  padding: 3px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+section { flex: 1; padding: 40px 0; overflow-wrap: anywhere; }
+.question {
+  width: fit-content;
+  max-width: 88%;
+  margin: 0 0 32px auto;
+  background: #dceee6;
+  border-radius: 20px 20px 4px 20px;
+  padding: 12px 18px;
+}
+h2 { font-size: 15px; color: #146955; margin: 0; gap: 8px; }
+h2 span { font-size: 21px; }
+.reply { margin: 6px 0 8px; max-width: 34em; }
+button, textarea { font: inherit; border: none; background: transparent; color: inherit; }
+button { cursor: pointer; padding: 5px 0; font-size: 14px; }
+footer { gap: 20px; color: #536861; }
+.edit:hover { color: #146955; }
+.delete:hover { color: #ad3427; }
+.composer {
+  align-items: flex-end;
+  padding: 14px;
+  border: 1px solid #d3dfdb;
+  border-radius: 20px;
+  background: white;
+  box-shadow: 0 6px 24px #1845330a;
+}
+.composer:focus-within { border-color: #146955; }
+textarea { flex: 1; min-width: 0; resize: vertical; outline: none; }
+.send { padding: 7px 17px; }
+.send:hover { background: #105343; }
+small { margin-top: 10px; text-align: center; color: #60736d; }
+
+[hidden] { display: none; }
+main { height: 100vh; height: 100dvh; }
+section { overflow-y: auto; min-height: 0; padding: 24px 6px; }
+article + article { margin-top: 28px; }
+.question, .reply { white-space: pre-wrap; }
+#empty { color: #536861; text-align: center; margin-top: 12vh; }
+#status { min-height: 28px; font-size: 14px; color: #536861; }
+small { display: block; }
+.editor { padding: 12px; background: white; border-radius: 14px; margin-bottom: 14px; }
+.editor textarea { display: block; width: 100%; margin-bottom: 10px; }
+.editor textarea:focus { outline: 2px solid #146955; }
+.cancel, .remove { margin-left: 12px; }
+.remove { color: #a63222; font-weight: 600; }
+.confirmation { font-size: 14px; }
+button:disabled { opacity: .6; cursor: wait; }
