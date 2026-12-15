@@ -3,33 +3,49 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>小栈 · AI 聊天</title>
-  <link rel="stylesheet" href="style.css">
-  <script defer src="app.js"></script>
+  <title>小栈 · 本地聊天</title>
+  <link rel="stylesheet" href="/frontend/style.css">
+  <script defer src="/frontend/app.js"></script>
 </head>
 <body>
   <main>
     <header>
       <span class="logo" aria-hidden="true">✳</span>
       <h1>小栈</h1>
-      <span class="badge">静态预览</span>
+      <span class="badge">本地对话</span>
     </header>
-    <section aria-label="聊天记录" aria-live="polite">
-      <article>
-        <p class="question">能用一个例子解释什么是 API 吗？</p>
-        <h2><span aria-hidden="true">✳</span> 小栈</h2>
-        <p class="reply">比如你打开天气应用，应用会通过天气服务提供的 API 发送城市名。服务返回气温和天气状况，应用再把它们显示在屏幕上。</p>
-        <footer>
-          <button type="button" class="edit">修改</button>
-          <button type="button" class="delete">删除</button>
-        </footer>
-      </article>
+    <section aria-label="聊天记录">
+      <p id="empty">正在加载聊天记录…</p>
     </section>
-    <div class="composer">
-      <textarea rows="2" aria-label="消息内容" placeholder="输入你想问的问题…"></textarea>
-      <button type="button" class="send">发送 ↑</button>
-    </div>
-    <small>示例对话 · 暂未连接后端</small>
+    <aside>
+      <div role="status" id="status"></div>
+      <form class="composer">
+        <textarea rows="2" aria-label="消息内容" placeholder="输入你想问的问题…"></textarea>
+        <button type="submit" class="send">发送 ↑</button>
+      </form>
+      <small>当前固定回复“你好” · 重启服务后记录会清空</small>
+    </aside>
   </main>
+  <template id="record">
+    <article>
+      <p class="question"></p>
+      <form class="editor" hidden>
+        <textarea rows="2" aria-label="修改问题"></textarea>
+        <button class="send" type="submit">保存</button>
+        <button type="button" class="cancel">取消</button>
+      </form>
+      <h2><span aria-hidden="true">✳</span> 小栈</h2>
+      <p class="reply"></p>
+      <footer>
+        <button type="button" class="edit">修改</button>
+        <button type="button" class="delete">删除</button>
+      </footer>
+      <div class="confirmation" hidden>
+        删除这条问答？
+        <button type="button" class="remove">确认删除</button>
+        <button type="button" class="cancel">取消</button>
+      </div>
+    </article>
+  </template>
 </body>
 </html>

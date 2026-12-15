@@ -61,3 +61,19 @@ textarea { flex: 1; min-width: 0; resize: vertical; outline: none; }
 .send { padding: 7px 17px; }
 .send:hover { background: #105343; }
 small { margin-top: 10px; text-align: center; color: #60736d; }
+
+[hidden] { display: none; }
+main { height: 100vh; height: 100dvh; }
+section { overflow-y: auto; min-height: 0; padding: 24px 6px; }
+article + article { margin-top: 28px; }
+.question, .reply { white-space: pre-wrap; }
+#empty { color: #536861; text-align: center; margin-top: 12vh; }
+#status { min-height: 28px; font-size: 14px; color: #536861; }
+small { display: block; }
+.editor { padding: 12px; background: white; border-radius: 14px; margin-bottom: 14px; }
+.editor textarea { display: block; width: 100%; margin-bottom: 10px; }
+.editor textarea:focus { outline: 2px solid #146955; }
+.cancel, .remove { margin-left: 12px; }
+.remove { color: #a63222; font-weight: 600; }
+.confirmation { font-size: 14px; }
+button:disabled { opacity: .6; cursor: wait; }
