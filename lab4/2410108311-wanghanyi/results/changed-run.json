@@ -1,0 +1,26 @@
+{
+  "base_url": "http://127.0.0.1:5001",
+  "interrupted": false,
+  "phases": [
+    {
+      "phase": "slow",
+      "started_at": "2026-12-15T15:19:43+00:00",
+      "ended_at": "2026-12-15T15:20:14+00:00",
+      "settings": {
+        "name": "slow",
+        "rate": 2,
+        "delay": 1.0,
+        "error_every": 0
+      },
+      "duration_seconds": 30,
+      "scheduled": 60,
+      "sent": 60,
+      "skipped": 0,
+      "success": 60,
+      "http_or_business_errors": 0,
+      "transport_errors": 0,
+      "unexpected_results": 0,
+      "client_mean_seconds": 1.0359365980024449
+    }
+  ]
+}

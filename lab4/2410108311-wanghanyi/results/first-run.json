@@ -1,0 +1,106 @@
+{
+  "base_url": "http://127.0.0.1:5001",
+  "interrupted": false,
+  "phases": [
+    {
+      "phase": "baseline",
+      "started_at": "2026-12-15T15:16:45+00:00",
+      "ended_at": "2026-12-15T15:17:15+00:00",
+      "settings": {
+        "name": "baseline",
+        "rate": 1,
+        "delay": 0.1,
+        "error_every": 0
+      },
+      "duration_seconds": 30,
+      "scheduled": 30,
+      "sent": 30,
+      "skipped": 0,
+      "success": 30,
+      "http_or_business_errors": 0,
+      "transport_errors": 0,
+      "unexpected_results": 0,
+      "client_mean_seconds": 0.13885839716531337
+    },
+    {
+      "phase": "burst",
+      "started_at": "2026-12-15T15:17:15+00:00",
+      "ended_at": "2026-12-15T15:17:45+00:00",
+      "settings": {
+        "name": "burst",
+        "rate": 4,
+        "delay": 0.1,
+        "error_every": 0
+      },
+      "duration_seconds": 30,
+      "scheduled": 120,
+      "sent": 120,
+      "skipped": 0,
+      "success": 120,
+      "http_or_business_errors": 0,
+      "transport_errors": 0,
+      "unexpected_results": 0,
+      "client_mean_seconds": 0.13762761626276188
+    },
+    {
+      "phase": "slow",
+      "started_at": "2026-12-15T15:17:45+00:00",
+      "ended_at": "2026-12-15T15:18:18+00:00",
+      "settings": {
+        "name": "slow",
+        "rate": 2,
+        "delay": 3,
+        "error_every": 0
+      },
+      "duration_seconds": 30,
+      "scheduled": 60,
+      "sent": 52,
+      "skipped": 8,
+      "success": 52,
+      "http_or_business_errors": 0,
+      "transport_errors": 0,
+      "unexpected_results": 0,
+      "client_mean_seconds": 3.035743478296074
+    },
+    {
+      "phase": "errors",
+      "started_at": "2026-12-15T15:18:18+00:00",
+      "ended_at": "2026-12-15T15:18:48+00:00",
+      "settings": {
+        "name": "errors",
+        "rate": 1,
+        "delay": 0.1,
+        "error_every": 3
+      },
+      "duration_seconds": 30,
+      "scheduled": 30,
+      "sent": 30,
+      "skipped": 0,
+      "success": 20,
+      "http_or_business_errors": 10,
+      "transport_errors": 0,
+      "unexpected_results": 0,
+      "client_mean_seconds": 0.13856720415254434
+    },
+    {
+      "phase": "recovery",
+      "started_at": "2026-12-15T15:18:48+00:00",
+      "ended_at": "2026-12-15T15:19:18+00:00",
+      "settings": {
+        "name": "recovery",
+        "rate": 1,
+        "delay": 0.1,
+        "error_every": 0
+      },
+      "duration_seconds": 30,
+      "scheduled": 30,
+      "sent": 30,
+      "skipped": 0,
+      "success": 30,
+      "http_or_business_errors": 0,
+      "transport_errors": 0,
+      "unexpected_results": 0,
+      "client_mean_seconds": 0.13892075701927145
+    }
+  ]
+}
